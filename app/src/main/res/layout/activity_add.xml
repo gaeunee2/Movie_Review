@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgAddPoster"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/circle_image"
+            android:clipToOutline="true"
+            android:outlineProvider="background"
+            android:scaleType="centerCrop"
+            android:src="@drawable/default_image" />
+
+        <EditText
+            android:id="@+id/etAddTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="영화 제목" />
+
+        <EditText
+            android:id="@+id/etAddGenre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="장르" />
+
+        <EditText
+            android:id="@+id/etAddDirector"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="감독" />
+
+        <EditText
+            android:id="@+id/etAddActor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="주연 배우" />
+
+        <EditText
+            android:id="@+id/etAddRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="평점 (0.0 ~ 10.0)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etAddRelease"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="개봉일" />
+
+        <Button
+            android:id="@+id/btnAddConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#FFB6C1"
+            android:text="추가"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnAddCancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#FFB6C1"
+            android:text="취소"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</ScrollView>
